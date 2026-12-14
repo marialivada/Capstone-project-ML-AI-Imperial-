@@ -1,8 +1,8 @@
-# Capstone-project-ML-AI-Imperial-
-Black-box optimisation (BBO) capstone for the Imperial College Professional Certificate in Machine Learning and AI.
+# Black-Box Optimisation (BBO) Capstone Project
+
 ## 1. Project overview
 
-This challenge is about finding the inputs that maximise eight unknown functions, with one query per function per round. I see what each function returns, but not how it works.
+This challenge asks me to find the inputs that maximise eight unknown functions, with one query per function per round. I see what each function returns, but not how it works.
 
 This mirrors real ML work: tuning hyperparameters, drug trials or production processes all involve expensive evaluations. The high-level idea is to build a cheap model of each function from the data so far, then use it to decide where the next expensive query is worth spending.
 
@@ -60,4 +60,4 @@ This section is a living record, updated each round.
 
 ## Repository contents
 
-Code (`bbo_week.py` for the weekly GP analysis, plus regression, SVM and plotting scripts), data (`.npy` files and `new_points.csv` with all results) and weekly reflections.
+`code/` (GP analysis in `bbo_week.py`, plus regression, SVM and plotting scripts), `data/` (starting `.npy` files and all results), and `queries/`, `plots/` and `reflections/` per round.
